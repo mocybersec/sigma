@@ -3660,3 +3660,13 @@ https://github.com/0xsyr0/Awesome-Cybersecurity-Handbooks/blob/7b8935fe4c82cb64d
 https://doublepulsar.com/follina-a-microsoft-office-code-execution-vulnerability-1a47fce5629e
 https://www.virustotal.com/gui/file/1c547a064494a35d6b5e6b459de183ab2720a22725e082bed6f6629211f7abc1/behavior
 https://web.archive.org/web/20160928212230/https://www.adaptforward.com/2016/09/using-netshell-to-execute-evil-dlls-and-persist-on-a-host/
+https://help.duo.com/s/article/6327?language=en_US
+https://forensicitguy.github.io/xloader-formbook-velvetsweatshop-spreadsheet/
+https://www.loobins.io/binaries/sysctl/#
+http://www.hexacorn.com/blog/2013/01/19/beyond-good-ol-run-key-part-3/
+https://www.bleepingcomputer.com/news/security/microsoft-exchange-servers-hacked-to-deploy-hive-ransomware/
+https://www.intrinsec.com/alphv-ransomware-gang-analysis/?cn-reloaded=1
+https://symantec-enterprise-blogs.security.com/blogs/threat-intelligence/cicada-apt10-japan-espionage
+https://github.com/embedi/CVE-2017-11882
+https://paper.seebug.org/1495/
+https://community.fortinet.com/t5/FortiGate/Technical-Tip-Critical-vulnerability-Protect-against-heap-based/ta-p/239420
